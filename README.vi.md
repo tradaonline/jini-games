@@ -14,6 +14,12 @@ Jini Store và UR Muse theo giấy phép GPL-3.0, mã nguồn đính kèm trong 
 
 **Trạng thái:** Bản thử. Cửa hàng đã chạy trên Smart Pro S và RG SP; từng game chưa được thử hết trên máy thật.
 
+## ZyperOS
+
+Retronos được fork từ [ZyperOS](https://zyperos.com/), firmware cũng hỗ trợ TrimUI Smart Pro S. Jini Store hiện chưa mở được trên ZyperOS, vì các gói cài mới chỉ nhận máy chạy Retronos. Hai hệ có nhiều điểm chung nên có thể sẽ hỗ trợ sau.
+
+Cảm ơn Tarik Caramanico và mọi người đứng sau ZyperOS, nền tảng của Retronos. Jini Store là dự án độc lập, không phải phần chính thức của ZyperOS.
+
 ## ROM gốc: Jini Games
 
 Cho **TrimUI Smart Pro S (TG5050)** chạy ROM gốc.

@@ -9,7 +9,7 @@ Jini Store is free, with no ads, accounts or purchases. It comes with 19 games a
 | | |
 | --- | --- |
 | **Handhelds** | TrimUI Smart Pro S, Anbernic RG SP |
-| **System** | Retronos (for the stock TrimUI system, see [Jini Games](#stock-trimui-system-jini-games) below) |
+| **System** | Retronos, a fork of [ZyperOS](https://zyperos.com/) (for the stock TrimUI system, see [Jini Games](#stock-trimui-system-jini-games) below) |
 | **Needs** | Wi-Fi to download. Installed games play offline. |
 
 ## Install
@@ -53,6 +53,10 @@ Removing a game keeps its saves, and they come back if you install it again. Jin
 
 This is a test release. The store runs on both handhelds, but not every game has been tested on real hardware yet. Found a problem? [Open an issue](https://github.com/tradaonline/jini-games/issues) with the game's name and your handheld.
 
+## ZyperOS
+
+[ZyperOS](https://zyperos.com/) is the firmware Retronos is forked from, and it also runs on the TrimUI Smart Pro S. Jini Store does not start on ZyperOS yet: the current packages only recognize handhelds running Retronos. The two systems have a lot in common, so support may come later.
+
 ## Stock TrimUI system: Jini Games
 
 For the **TrimUI Smart Pro S (TG5050)** on its stock system there is the older Jini Games. It comes with 2048 and downloads the other games over Wi-Fi. No firmware changes are needed.
@@ -64,6 +68,10 @@ For the **TrimUI Smart Pro S (TG5050)** on its stock system there is the older J
 When you update, keep `Apps/jini-games/saves/` and `Apps/jini-games/library/`: they hold your saves and downloaded games.
 
 To install a single game without Jini Games, download the file ending in `-TG5050-standalone.zip` from its [release](https://github.com/tradaonline/jini-games/releases) and copy its folder into `Apps/`. Keep your old saves when you upgrade. This version is also a test release.
+
+## Thanks
+
+To Tarik Caramanico and everyone behind [ZyperOS](https://zyperos.com/), which Retronos is built on. Jini Store is an independent project, not an official part of ZyperOS.
 
 ## License
 
