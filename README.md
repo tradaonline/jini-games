@@ -8,8 +8,7 @@ Jini Store is free, with no ads, accounts or purchases. It comes with 19 games a
 
 | | |
 | --- | --- |
-| **Handhelds** | TrimUI Smart Pro S, Anbernic RG SP |
-| **System** | Retronos, a fork of [ZyperOS](https://zyperos.com/) (for the stock TrimUI system, see [Jini Games](#stock-trimui-system-jini-games) below) |
+| **Works on** | [Retronos for the TrimUI Smart Pro S](https://github.com/tradaonline/retronos) and [Retronos for the Anbernic RG SP](https://github.com/tradaonline/retronos-rgsp) |
 | **Needs** | Wi-Fi to download. Installed games play offline. |
 
 ## Install
@@ -55,19 +54,7 @@ This is a test release. The store runs on both handhelds, but not every game has
 
 ## ZyperOS
 
-[ZyperOS](https://zyperos.com/) is the firmware Retronos is forked from, and it also runs on the TrimUI Smart Pro S. Jini Store does not start on ZyperOS yet: the current packages only recognize handhelds running Retronos. The two systems have a lot in common, so support may come later.
-
-## Stock TrimUI system: Jini Games
-
-For the **TrimUI Smart Pro S (TG5050)** on its stock system there is the older Jini Games. It comes with 2048 and downloads the other games over Wi-Fi. No firmware changes are needed.
-
-1. Download [Jini-Games-TG5050.zip](https://github.com/tradaonline/jini-games/releases/download/jini-v1.0.0/Jini-Games-TG5050.zip).
-2. Copy `Apps/jini-games/` from the zip into `Apps/` on the microSD card.
-3. Restart and open **Apps → Jini Games**. Press `+` to get more games.
-
-When you update, keep `Apps/jini-games/saves/` and `Apps/jini-games/library/`: they hold your saves and downloaded games.
-
-To install a single game without Jini Games, download the file ending in `-TG5050-standalone.zip` from its [release](https://github.com/tradaonline/jini-games/releases) and copy its folder into `Apps/`. Keep your old saves when you upgrade. This version is also a test release.
+[ZyperOS](https://zyperos.com/) is the firmware [Retronos](https://github.com/tradaonline/retronos) is forked from, and it also runs on the TrimUI Smart Pro S. Jini Store does not start on ZyperOS yet: the current packages only recognize handhelds running Retronos. The two systems have a lot in common, so support may come later.
 
 ## Thanks
 
