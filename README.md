@@ -6,11 +6,11 @@ Kho phát hành game và app cho máy chơi game cầm tay.
 
 Cho **TrimUI Smart Pro S** và **Anbernic RG SP** chạy Retronos. Mỗi game hoặc app cài từ Jini Store có icon riêng trên kệ Ports, mở thẳng không cần qua cửa hàng.
 
-Tải [Jini-Store-Retronos.zip](https://github.com/tradaonline/jini-games/releases/download/jini-games-v2.0.0/Jini-Store-Retronos.zip), giải nén vào gốc thẻ nhớ (gộp với thư mục `Roms` sẵn có), rồi mở **Ports → Jini Store**. Game và file lưu của Jini Games cũ được chuyển ra Ports ở lần mở đầu tiên.
+Tải [Jini-Store-Retronos.zip](https://github.com/tradaonline/jini-games/releases/download/jini-games-v2.0.1/Jini-Store-Retronos.zip), giải nén vào gốc thẻ nhớ (gộp với thư mục `Roms` sẵn có), rồi mở **Ports → Jini Store**. Game và file lưu của Jini Games cũ được chuyển ra Ports ở lần mở đầu tiên.
 
 Jini Store và UR Muse theo giấy phép GPL-3.0, mã nguồn đính kèm trong bản phát hành của từng app.
 
-**Trạng thái:** Bản thử, chưa chạy trên máy thật.
+**Trạng thái:** Bản thử. Cửa hàng đã chạy trên Smart Pro S và RG SP; từng game chưa được thử hết trên máy thật.
 
 ## ROM gốc: Jini Games
 
