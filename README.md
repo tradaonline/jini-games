@@ -1,31 +1,70 @@
 # Jini Store
 
-Kho phát hành game và app cho máy chơi game cầm tay.
+Free games and apps for retro handhelds. Pick one, press A, and it gets its own icon on your Ports shelf.
 
-## Retronos: Jini Store
+[Tiếng Việt](README.vi.md)
 
-Cho **TrimUI Smart Pro S** và **Anbernic RG SP** chạy Retronos. Mỗi game hoặc app cài từ Jini Store có icon riêng trên kệ Ports, mở thẳng không cần qua cửa hàng.
+Jini Store is free, with no ads, accounts or purchases. It comes with 19 games and UR Muse, a music player.
 
-Tải [Jini-Store-Retronos.zip](https://github.com/tradaonline/jini-games/releases/download/jini-games-v2.0.1/Jini-Store-Retronos.zip), giải nén vào gốc thẻ nhớ (gộp với thư mục `Roms` sẵn có), rồi mở **Ports → Jini Store**. Game và file lưu của Jini Games cũ được chuyển ra Ports ở lần mở đầu tiên.
+| | |
+| --- | --- |
+| **Handhelds** | TrimUI Smart Pro S, Anbernic RG SP |
+| **System** | Retronos (for the stock TrimUI system, see [Jini Games](#stock-trimui-system-jini-games) below) |
+| **Needs** | Wi-Fi to download. Installed games play offline. |
 
-Jini Store và UR Muse theo giấy phép GPL-3.0, mã nguồn đính kèm trong bản phát hành của từng app.
+## Install
 
-**Trạng thái:** Bản thử. Cửa hàng đã chạy trên Smart Pro S và RG SP; từng game chưa được thử hết trên máy thật.
+1. Download [Jini-Store-Retronos.zip](https://github.com/tradaonline/jini-games/releases/download/jini-games-v2.0.1/Jini-Store-Retronos.zip).
+2. Unzip it to the root of your SD card. If your computer asks, merge it with the `Roms` folder already there.
+3. Put the card back, turn on Wi-Fi and open **Ports → Jini Store**.
 
-## ROM gốc: Jini Games
+Downloads use HTTPS, so the handheld's date and time must be right.
 
-Cho **TrimUI Smart Pro S (TG5050)** chạy ROM gốc.
+If you had the older Jini Games on Retronos, your games and saves move to the Ports shelf the first time you open Jini Store.
 
-Jini Games kèm **2048**. Nút `+` tải game bổ sung qua Wi‑Fi; tải xong có thể chơi offline. Game cài qua Jini dùng thư viện và save riêng, không ghi đè bản cài tay.
+## Use
 
-### Cài đặt
+| Button | In the store |
+| --- | --- |
+| **D-pad** | Browse |
+| **A** | Get, open or update the selected app |
+| **X** | Details |
+| **Y** | Updates |
+| **L1 / R1** | All, Games, Apps, Installed |
+| **B** | Back or exit |
 
-Tải [Jini-Games-TG5050.zip](https://github.com/tradaonline/jini-games/releases/download/jini-v1.0.0/Jini-Games-TG5050.zip). Giải nén `Apps/jini-games/` vào thư mục `Apps/` trên microSD. Khởi động lại và chọn **Apps → Jini Games**. Nếu cập nhật, giữ nguyên `Apps/jini-games/saves/` và `Apps/jini-games/library/`.
+Removing a game keeps its saves, and they come back if you install it again. Jini Store also updates itself.
 
-Wi‑Fi và ngày giờ chính xác là điều kiện tải game qua HTTPS. Chơi game đã cài không cần mạng. Không cần sửa firmware.
+## What's inside
 
-**Trạng thái:** Bản thử công khai, chưa nghiệm thu đầy đủ trên máy thật.
+**App**
 
-### Game cài tay
+- **UR Muse**: YouTube Music with offline songs
 
-Tải ZIP có hậu tố `-TG5050-standalone.zip` trong [GitHub Releases](https://github.com/tradaonline/jini-games/releases). Chép thư mục game vào `Apps/` trên microSD, không cần Jini Games. Không ghi đè save cũ khi nâng cấp.
+**Games**
+
+- **Arcade**: Tetrix, Skyhop, Bobble Pop, Tank Combat, Froggit
+- **Puzzle**: 2048, Match Three, Sokoban, Sudoku, Lines 98
+- **Board and cards**: Chess, Checkers, Reversi, Tic-Tac-Toe, Klondike
+- **Sports**: Pool, Mini Golf
+- **Strategy and adventure**: Reef Raiders, Papertrails
+
+## Status
+
+This is a test release. The store runs on both handhelds, but not every game has been tested on real hardware yet. Found a problem? [Open an issue](https://github.com/tradaonline/jini-games/issues) with the game's name and your handheld.
+
+## Stock TrimUI system: Jini Games
+
+For the **TrimUI Smart Pro S (TG5050)** on its stock system there is the older Jini Games. It comes with 2048 and downloads the other games over Wi-Fi. No firmware changes are needed.
+
+1. Download [Jini-Games-TG5050.zip](https://github.com/tradaonline/jini-games/releases/download/jini-v1.0.0/Jini-Games-TG5050.zip).
+2. Copy `Apps/jini-games/` from the zip into `Apps/` on the microSD card.
+3. Restart and open **Apps → Jini Games**. Press `+` to get more games.
+
+When you update, keep `Apps/jini-games/saves/` and `Apps/jini-games/library/`: they hold your saves and downloaded games.
+
+To install a single game without Jini Games, download the file ending in `-TG5050-standalone.zip` from its [release](https://github.com/tradaonline/jini-games/releases) and copy its folder into `Apps/`. Keep your old saves when you upgrade. This version is also a test release.
+
+## License
+
+Jini Store and UR Muse are GPL-3.0, with source code attached to each release. The games carry their own licenses inside their packages.
